@@ -1025,6 +1025,8 @@
 
 * [Awesome Embodied Vision](https://github.com/ChanganVR/awesome-embodied-vision)
 
+* [Awesome Embodied AI](https://github.com/fendouai/awesome-embodied-ai)
+
 * [Awesome Robotics](https://github.com/kiloreux/awesome-robotics)
 
 * [Awesome Vision-and-Language](https://github.com/sangminwoo/awesome-vision-and-language)
